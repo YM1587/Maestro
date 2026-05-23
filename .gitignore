@@ -1,0 +1,26 @@
+runs/
+review_queue/
+approved/
+rejected/
+__pycache__/
+*.pyc
+
+# Keep large or sensitive document payloads out of this repo.
+harvested_docs/
+pdfs/
+output/
+*.pdf
+*.docx
+*.doc
+*.zip
+*.7z
+*.rar
+
+# Local/editor noise.
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

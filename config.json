@@ -1,0 +1,49 @@
+{
+  "default_input": "../pdfs/harvested_docs",
+  "domains": [
+    "Consulting",
+    "Data Science",
+    "Finance",
+    "Legal",
+    "Product",
+    "SWE"
+  ],
+  "minimum_pages": 5,
+  "preferred_minimum_pages": 8,
+  "public_source_signals": [
+    "arxiv",
+    "doi",
+    "oa_",
+    "open_access",
+    "journal",
+    "proceedings",
+    "conference",
+    "preprint",
+    "springer",
+    "elsevier",
+    "mdpi",
+    "frontiers",
+    "plos",
+    "ssrn",
+    "pubmed",
+    "systematic_review",
+    "literature_review"
+  ],
+  "template_signals": [
+    "template",
+    "sample",
+    "example",
+    "demo",
+    "placeholder",
+    "boilerplate"
+  ],
+  "ai_risk_phrases": [
+    "as an ai language model",
+    "in today's fast-paced",
+    "it is important to note",
+    "this document aims to",
+    "in conclusion",
+    "certainly,",
+    "of course,"
+  ]
+}
