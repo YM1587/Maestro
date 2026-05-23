@@ -40,6 +40,13 @@ Or provide an explicit source folder:
 python maestro_compliance.py triage --input ../pdfs/harvested_docs
 ```
 
+For compliant production work, put owned/shareable source documents under
+`source_documents/` and triage that folder:
+
+```bash
+python maestro_compliance.py triage --input source_documents
+```
+
 By default, obvious non-document files such as `manifest.json` are skipped. Use
 `--include-non-docs` if you want them listed in the report.
 
@@ -119,6 +126,11 @@ The previous pipeline was optimized for converting many PDFs. The project rules
 require a stricter first step: source compliance. Faster conversion does not help
 if the source files are public academic papers, templates, or documents you do
 not have the right to share.
+
+The harvested document folder is useful for testing the workflow, but current
+triage treats public academic, open-access, NIST/reference, and template-like
+sources as rejects because they do not satisfy the project requirement for
+authentic enterprise working documents that the contributor owns or may share.
 
 ## Git Safety
 

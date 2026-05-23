@@ -27,7 +27,12 @@
     "ssrn",
     "pubmed",
     "systematic_review",
-    "literature_review"
+    "literature_review",
+    "nist",
+    "national_institute_of_standards",
+    "cybersecurity_framework",
+    "risk_management_framework",
+    "special_publication"
   ],
   "template_signals": [
     "template",

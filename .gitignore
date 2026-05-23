@@ -2,6 +2,7 @@ runs/
 review_queue/
 approved/
 rejected/
+source_documents/*
 __pycache__/
 *.pyc
 
@@ -24,3 +25,6 @@ venv/
 .vscode/
 .DS_Store
 Thumbs.db
+
+!source_documents/.gitkeep
+!source_documents/README.md
